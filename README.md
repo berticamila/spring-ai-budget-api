@@ -83,3 +83,17 @@ Run the application and tests:
 
 - Educational final project focused on AI plus architectural discipline.
 - External provider integration tests may require active credentials.
+
+## Créditos
+
+Este projeto foi desenvolvido como parte do Desafio de Projeto de
+Spring Boot e Spring AI da Digital Innovation One (DIO).
+
+A implementação inicial foi baseada no projeto apresentado pelo
+instrutor Thiago Poiani, disponível no repositório oficial da trilha.
+
+- [Repositório original](https://github.com/digitalinnovationone/dio-spring-boot-learning-track)
+- [Projeto base Spring AI](https://github.com/digitalinnovationone/dio-spring-boot-learning-track/tree/main/05-spring-ai)
+
+As melhorias implementadas durante o desafio serão documentadas
+neste repositório.
